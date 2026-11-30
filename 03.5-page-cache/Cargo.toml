@@ -1,0 +1,10 @@
+[package]
+name = "page-cache"
+version = "0.1.0"
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+libc.workspace = true
+memory = { path = "../03-memory" }
+file = { path = "../02-file" }
