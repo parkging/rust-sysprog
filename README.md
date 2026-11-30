@@ -50,10 +50,10 @@ rust-sysprog/
 | 15 | 튜닝 방법론 | (신규) | USE 방법론, 벤치마크 설계 | 6 |
 
 ### 00. Rust 기초
-- [ ] 00-1 hello와 cargo workspace
-- [ ] 00-2 소유권과 빌림
-- [ ] 00-3 `Result`와 `?`, 에러 처리
-- [ ] 00-4 `unsafe`와 `libc::getpid` 직접 호출
+- [x] 00-1 hello와 cargo workspace
+- [x] 00-2 소유권과 빌림
+- [x] 00-3 `Result`와 `?`, 에러 처리
+- [x] 00-4 `unsafe`와 `libc::getpid` 직접 호출
 
 ### 01. 프로세스
 - [ ] 01-1 `fork` + `wait`
