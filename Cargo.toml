@@ -1,6 +1,6 @@
 [workspace]
 resolver = "2"
-members = ["00-rust-basics", "01-process", "02-file"]
+members = ["00-rust-basics", "01-process", "02-file", "03-memory", "03.5-page-cache"]
 
 [workspace.package]
 edition = "2021"
