@@ -1,0 +1,9 @@
+[package]
+name = "process"
+version = "0.1.0"
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+libc.workspace = true
+nix.workspace = true
